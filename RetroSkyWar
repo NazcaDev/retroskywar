@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Sky War - Gizlilik Politikası / Privacy Policy</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap');
+
+        :root {
+            --bg-dark: #0B132B;
+            --bg-panel: #1C2541;
+            --neon-cyan: #00FFFF;
+            --neon-pink: #FF2A6D;
+            --retro-gold: #FFEA00;
+            --text-main: #E0E1DD;
+            --text-muted: #778DA9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Share Tech Mono', monospace;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background-image:
+                linear-gradient(rgba(11, 19, 43, 0.95), rgba(11, 19, 43, 0.95)),
+                repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 255, 255, 0.05) 2px, rgba(0, 255, 255, 0.05) 4px);
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            background-color: var(--bg-panel);
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+            border: 2px solid var(--neon-cyan);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink));
+        }
+
+        h1 {
+            color: var(--neon-cyan);
+            margin-bottom: 10px;
+            font-size: 1.8rem;
+            font-family: 'Press Start 2P', cursive;
+            text-shadow: 2px 2px 0px rgba(255, 42, 109, 0.5);
+            line-height: 1.4;
+        }
+
+        .subtitle {
+            color: var(--retro-gold);
+            font-size: 1.1rem;
+            margin-top: 15px;
+        }
+
+        .language-switcher {
+            display: flex;
+            justify-content: center;
+            margin: 25px 0 10px 0;
+            gap: 15px;
+        }
+
+        .lang-btn {
+            padding: 10px 20px;
+            background-color: transparent;
+            color: var(--text-main);
+            border: 2px solid var(--text-muted);
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.7rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .lang-btn:hover {
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .lang-btn.active {
+            background-color: rgba(255, 42, 109, 0.2);
+            border-color: var(--neon-pink);
+            color: var(--neon-pink);
+            box-shadow: 0 0 15px rgba(255, 42, 109, 0.4);
+        }
+
+        .content-section {
+            background-color: var(--bg-panel);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(0, 255, 255, 0.2);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+            animation: glitchFade 0.4s ease forwards;
+        }
+
+        @keyframes glitchFade {
+            0% { opacity: 0; transform: translateX(-10px); }
+            50% { opacity: 0.5; transform: translateX(5px); }
+            100% { opacity: 1; transform: translateX(0); }
+        }
+
+        h2 {
+            color: var(--neon-pink);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed var(--neon-pink);
+            font-size: 1.5rem;
+            font-family: 'Press Start 2P', cursive;
+        }
+
+        h3 {
+            color: var(--neon-cyan);
+            margin: 30px 0 15px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+        }
+
+        h3::before {
+            content: "> ";
+            color: var(--retro-gold);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            color: #C0C0C0;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+            color: #C0C0C0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .highlight {
+            background-color: rgba(0, 255, 255, 0.1);
+            border-left: 4px solid var(--neon-cyan);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            color: var(--text-main);
+        }
+
+        .warning-box {
+            background-color: rgba(255, 234, 0, 0.1);
+            border-left: 4px solid var(--retro-gold);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            color: #FFF;
+        }
+
+        .contact-info {
+            background-color: rgba(255, 42, 109, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border: 1px solid var(--neon-pink);
+            font-size: 1.2rem;
+            color: var(--neon-cyan);
+        }
+
+        .effective-date {
+            background-color: var(--neon-cyan);
+            color: var(--bg-dark);
+            padding: 10px 20px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 15px 0;
+            font-weight: bold;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.7rem;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 255, 255, 0.3);
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .brand-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .app-logo {
+            height: 90px;
+            width: 90px;
+            border-radius: 16px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+            border: 2px solid var(--neon-cyan);
+            background-color: var(--bg-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        a {
+            color: var(--neon-cyan);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--neon-cyan);
+            transition: all 0.3s;
+        }
+
+        a:hover {
+            color: var(--neon-pink);
+            border-bottom-color: var(--neon-pink);
+            text-shadow: 0 0 8px rgba(255, 42, 109, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.2rem; }
+            h2 { font-size: 1.2rem; }
+            h3 { font-size: 1.2rem; }
+            .language-switcher { flex-direction: column; align-items: center; }
+            .lang-btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand-header">
+            <div class="logo-container">
+                <!-- Retro Icon Placeholder -->
+                <div class="app-logo">🚀</div>
+            </div>
+            <div>
+                <h1>RETRO SKY WAR</h1>
+                <p class="subtitle">GİZLİLİK POLİTİKASI / PRIVACY POLICY</p>
+            </div>
+        </div>
+
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="tr">
+                <span>🇹🇷</span> TÜRKÇE
+            </button>
+            <button class="lang-btn" data-lang="en">
+                <span>🇬🇧</span> ENGLISH
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Türkçe İçerik -->
+        <section id="tr-content" class="content-section active">
+            <h2>GİZLİLİK POLİTİKASI</h2>
+
+            <p>Bu gizlilik politikası, <strong>Retro Sky War</strong> adlı mobil uygulamayı kullanırken sizinle ilgili bilgileri nasıl topladığımızı, kullandığımızı ve paylaştığımızı açıklar. Uygulamamızı indirerek veya kullanarak bu Gizlilik Politikasının şartlarını kabul etmiş sayılırsınız.</p>
+
+            <h3>Toplanan Bilgiler</h3>
+            <p>Bu uygulama, size daha iyi bir oyun deneyimi sunmak amacıyla bazı bilgileri otomatik olarak toplayabilir veya dış hizmet (üçüncü taraf) araçları kullanabilir:</p>
+            <ul>
+                <li><strong>Reklam Verileri:</strong> Uygulamamızda <em>Google AdMob</em> reklam ağı kullanılmaktadır. AdMob, size uygun reklamlar göstermek için cihaz reklam kimliğiniz dahil olmak üzere belirli cihaz ve kullanım verilerini toplayabilir.</li>
+                <li><strong>Kullanım Verileri (Analytics):</strong> Hataları tespit etmek ve oyun performansını artırmak amacıyla <em>Google Firebase Analytics</em> gibi analiz araçları kullanıyoruz. Bu araçlar anonim veriler toplar.</li>
+                <li><strong>Oyun Verileri:</strong> Oyun içi ilerlemeniz (skorlarınız, altınlarınız, vb.) cihazınızda <strong>yerel (local) olarak saklanır.</strong> Bizim tarafımızdan sunucularımıza kopyalanmaz veya saklanmaz.</li>
+            </ul>
+
+            <div class="highlight">
+                <p>Uygulamamız, sizden adınız, e-posta adresiniz veya telefon numaranız gibi <strong>doğrudan sizi tanımlayabilecek hiçbir kişisel veri talep etmez ve toplamaz.</strong></p>
+            </div>
+
+            <h3>Bilgilerin Kullanımı</h3>
+            <p>Toplanan kısıtlı anonim veya analitik veriler yalnızca şu amaçlarla kullanılır:</p>
+            <ol>
+                <li>Uygulamanın çalışmasını ve güvenliğini sağlamak</li>
+                <li>Oyun içi hataları (crash) çözmek</li>
+                <li>Oyun deneyimini geliştirmek</li>
+                <li>Uygulamanın ücretsiz kalabilmesi için reklam sunmak</li>
+            </ol>
+
+            <h3>Üçüncü Taraf Hizmetleri</h3>
+            <p>Uygulamamız, kendi gizlilik politikaları olan aşağıdaki üçüncü taraf hizmetleri kullanır:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Hizmetleri</a></li>
+                <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob</a></li>
+                <li><a href="https://firebase.google.com/policies/analytics" target="_blank">Google Analytics for Firebase</a></li>
+            </ul>
+
+            <div class="warning-box">
+                <p><strong>Çocukların Gizliliği:</strong> 13 yaşın altındaki kişilerden bilerek kişisel veri toplamıyoruz. Bir çocuğun kişisel bilgilerini bize sağladığını fark edersek, bunları derhal sileriz.</p>
+            </div>
+
+            <h3>Değişiklikler</h3>
+            <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Yeni politikayı bu sayfada yayınlayarak herhangi bir değişikliği size bildireceğiz.</p>
+
+            <div class="effective-date">YÜRÜRLÜK TARİHİ: 26 KASIM 2026</div>
+
+            <h3>İletişim</h3>
+            <p>Gizlilik Politikamızla ilgili herhangi bir sorunuz varsa, bizimle iletişime geçin:</p>
+            <div class="contact-info">
+                <span>📧</span> <strong>nazcadev@outlook.com</strong>
+            </div>
+        </section>
+
+        <!-- İngilizce İçerik -->
+        <section id="en-content" class="content-section">
+            <h2>PRIVACY POLICY</h2>
+
+            <p>This privacy policy explains how we collect, use, and share information about you when you use the mobile application <strong>Retro Sky War</strong>. By downloading or using the app, you agree to the terms of this Privacy Policy.</p>
+
+            <h3>Information We Collect</h3>
+            <p>This application may collect certain information automatically or use third-party services to provide you with a better gaming experience:</p>
+            <ul>
+                <li><strong>Advertising Data:</strong> Our application uses the <em>Google AdMob</em> advertising network. AdMob may collect certain device and usage data to serve you personalized ads.</li>
+                <li><strong>Usage Data (Analytics):</strong> We use analytics tools such as <em>Google Firebase Analytics</em> to identify bugs and improve game performance. These tools collect anonymous data.</li>
+                <li><strong>Game Data:</strong> Your in-game progress (scores, coins, etc.) is stored <strong>locally on your device.</strong> We do not copy or store this data on our servers.</li>
+            </ul>
+
+            <div class="highlight">
+                <p>Our application <strong>does not request or collect any personally identifiable information</strong> directly from you, such as your name, email address, or phone number.</p>
+            </div>
+
+            <h3>Use of Information</h3>
+            <p>The limited anonymous or analytical data collected is used solely for the following purposes:</p>
+            <ol>
+                <li>Ensuring the functionality and security of the application</li>
+                <li>Resolving in-game errors (crashes)</li>
+                <li>Improving the gaming experience</li>
+                <li>Serving advertisements to keep the app free</li>
+            </ol>
+
+            <h3>Third-Party Services</h3>
+            <p>Our application uses the following third-party services, which have their own privacy policies:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank">Google Play Services</a></li>
+                <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob</a></li>
+                <li><a href="https://firebase.google.com/policies/analytics" target="_blank">Google Analytics for Firebase</a></li>
+            </ul>
+
+            <div class="warning-box">
+                <p><strong>Children's Privacy:</strong> We do not knowingly collect personal data from anyone under the age of 13. If we become aware that a child has provided us with personal information, we will immediately delete it.</p>
+            </div>
+
+            <h3>Changes</h3>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page.</p>
+
+            <div class="effective-date">EFFECTIVE DATE: NOVEMBER 26, 2026</div>
+
+            <h3>Contact Us</h3>
+            <p>If you have any questions regarding our Privacy Policy, please contact us:</p>
+            <div class="contact-info">
+                <span>📧</span> <strong>nazcadev@outlook.com</strong>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NazcaDev. Retro Sky War.</p>
+    </footer>
+
+    <script>
+        // Dil değiştirme işlevi
+        document.querySelectorAll('.lang-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const lang = this.getAttribute('data-lang');
+
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                this.classList.add('active');
+
+                document.querySelectorAll('.content-section').forEach(section => {
+                    section.classList.remove('active');
+                });
+
+                document.getElementById(`${lang}-content`).classList.add('active');
+            });
+        });
+
+        // Tarayıcı diline göre varsayılanı ayarla
+        const userLang = navigator.language || navigator.userLanguage;
+        if (!userLang.startsWith('tr')) {
+            document.querySelector('.lang-btn[data-lang="tr"]').classList.remove('active');
+            document.querySelector('.lang-btn[data-lang="en"]').classList.add('active');
+            document.getElementById('tr-content').classList.remove('active');
+            document.getElementById('en-content').classList.add('active');
+        }
+    </script>
+</body>
+</html>
